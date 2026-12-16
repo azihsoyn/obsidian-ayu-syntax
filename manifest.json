@@ -1,0 +1,10 @@
+{
+  "id": "ayu-lang",
+  "name": "Ayu Syntax Highlighting",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Highlights code blocks in the Ayu programming language, in the editor and in reading view.",
+  "author": "azihsoyn",
+  "authorUrl": "https://github.com/azihsoyn",
+  "isDesktopOnly": false
+}

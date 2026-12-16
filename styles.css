@@ -1,0 +1,9 @@
+/* The colors of Ayu code, from the theme's own code colors, so that light and
+   dark themes both read. */
+.ayu-keyword { color: var(--code-keyword); }
+.ayu-type { color: var(--code-tag); }
+.ayu-string { color: var(--code-string); }
+.ayu-number { color: var(--code-value); }
+.ayu-comment { color: var(--code-comment); }
+.ayu-function { color: var(--code-function); }
+.ayu-hole { color: var(--code-important); font-style: italic; }

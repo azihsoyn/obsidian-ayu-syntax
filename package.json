@@ -1,0 +1,22 @@
+{
+  "name": "obsidian-ayu-syntax",
+  "version": "0.1.0",
+  "description": "Highlights Ayu code blocks in Obsidian.",
+  "private": true,
+  "type": "module",
+  "license": "MIT OR Apache-2.0",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc && node esbuild.config.mjs production",
+    "test": "node --test tests/*.test.ts",
+    "keywords": "node scripts/keywords.mjs"
+  },
+  "devDependencies": {
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.43.13",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.0.2"
+  }
+}
